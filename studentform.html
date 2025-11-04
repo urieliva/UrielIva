@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student registration</title> 
+    <form action="fieldset">
+        <fieldset>
+            <legend>Personal information</legend>
+        </fieldset>
+    </form> 
+</head>
+<body>
+    <h2>Student registration</h2>
+    <form action="">
+        <fieldset>
+        <label for="fname">Full name</label>
+        <input type="text" id="fname" name="fname"><br><br>
+
+        <label for="email address">Email address</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass"><br><br>
+
+        <label for="dob">Date of birth</label>
+        <input type="date" id="dob" name="dob">
+
+        <label>Gender:</label>
+        <!-- radio buttons -->
+        <label for="female">Female</label>
+        <input type="radio" value="female" id="female" name="gender"><br>
+
+        <label for="male">Male</label>
+        <input type="radio" value="male" id="male"  name="gender"><br>
+        </fieldset>
+        <fieldset>
+        <label for="Academic program"></label>
+         <select name="course" id="course"></select>
+            <option value="web development">Web development</option>
+            <option value="app development">Mobile app development</option>
+            <option value="data science">Data science</option>
+            <option value="cyber security">Cyber security</option>
+        </select><br>
+            <textarea name="msg" id="msg"placeholder="tell us about yourself" cols="50" rows="10"></textarea>
+            <label for="file">upload files</label>
+            <input type="file" id="file" name="file"><br>
+        </fieldset>
+        <button type="submit">REGISTER</button>
+        <button type="reset">CLEAR FORM</button>
+    </form>
+</html>
